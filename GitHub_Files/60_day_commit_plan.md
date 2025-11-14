@@ -1,0 +1,62 @@
+# 60-Day Commit Plan (High-impact commits)
+
+- Day 01: Commit - Project selection & EDA
+- Day 02: Commit - Project selection & EDA
+- Day 03: Commit - Project selection & EDA
+- Day 04: Commit - Project selection & EDA
+- Day 05: Commit - Project selection & EDA
+- Day 06: Commit - Modeling / Feature work
+- Day 07: Commit - Modeling / Feature work
+- Day 08: Commit - Modeling / Feature work
+- Day 09: Commit - Modeling / Feature work
+- Day 10: Commit - Modeling / Feature work
+- Day 11: Commit - Modeling / Feature work
+- Day 12: Commit - Modeling / Feature work
+- Day 13: Commit - Modeling / Feature work
+- Day 14: Commit - Modeling / Feature work
+- Day 15: Commit - Modeling / Feature work
+- Day 16: Commit - Modeling / Feature work
+- Day 17: Commit - Modeling / Feature work
+- Day 18: Commit - Modeling / Feature work
+- Day 19: Commit - Modeling / Feature work
+- Day 20: Commit - Modeling / Feature work
+- Day 21: Commit - Modeling / Feature work
+- Day 22: Commit - Modeling / Feature work
+- Day 23: Commit - Modeling / Feature work
+- Day 24: Commit - Modeling / Feature work
+- Day 25: Commit - Modeling / Feature work
+- Day 26: Commit - Modeling / Feature work
+- Day 27: Commit - Modeling / Feature work
+- Day 28: Commit - Modeling / Feature work
+- Day 29: Commit - Modeling / Feature work
+- Day 30: Commit - Modeling / Feature work
+- Day 31: Commit - Deployment & Docs
+- Day 32: Commit - Deployment & Docs
+- Day 33: Commit - Deployment & Docs
+- Day 34: Commit - Deployment & Docs
+- Day 35: Commit - Deployment & Docs
+- Day 36: Commit - Deployment & Docs
+- Day 37: Commit - Deployment & Docs
+- Day 38: Commit - Deployment & Docs
+- Day 39: Commit - Deployment & Docs
+- Day 40: Commit - Deployment & Docs
+- Day 41: Commit - Deployment & Docs
+- Day 42: Commit - Deployment & Docs
+- Day 43: Commit - Deployment & Docs
+- Day 44: Commit - Deployment & Docs
+- Day 45: Commit - Deployment & Docs
+- Day 46: Commit - Deployment & Docs
+- Day 47: Commit - Deployment & Docs
+- Day 48: Commit - Deployment & Docs
+- Day 49: Commit - Deployment & Docs
+- Day 50: Commit - Deployment & Docs
+- Day 51: Commit - Polish & Apply
+- Day 52: Commit - Polish & Apply
+- Day 53: Commit - Polish & Apply
+- Day 54: Commit - Polish & Apply
+- Day 55: Commit - Polish & Apply
+- Day 56: Commit - Polish & Apply
+- Day 57: Commit - Polish & Apply
+- Day 58: Commit - Polish & Apply
+- Day 59: Commit - Polish & Apply
+- Day 60: Commit - Polish & Apply
